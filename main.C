@@ -35,7 +35,7 @@ int main()
       printf("Division of the given numbers is:%d\n",num1/num2);
     }
     void mod(){
-      printf("Modulao of the given numbers is:\n",num1%num2);
+      printf("Modulao of the given numbers is:%d\n",num1%num2);
     }
     int other_menu(){
       printf("\n");
