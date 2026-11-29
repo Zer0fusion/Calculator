@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main()
 { 
-    int num1,num2,choice,result=0,n;
+    int num1,num2,choice,result=0,val;
     void heading(){
     printf("  ______   ______   __       ______   __  __   __       ______   ______  ______   ______   \n");
     printf(" /\\  ___\\ /\\  __ \\ /\\ \\     /\\  ___\\ /\\ \\/\\ \\ /\\ \\     /\\  __ \\ /\\__  _\\/\\  __ \\ /\\  == \\  \n");
@@ -100,7 +100,6 @@ int main()
       }
       else if (choice==2) {
         printf("Enter the number of values to be added:");
-        int val;
         scanf("%d", &val);
         int arr[val]={};
         printf("Enter the values to be added \n");
