@@ -32,7 +32,7 @@ int main()
       printf("Muliplication of the given numbers is:%d\n",num1*num2);
     }
     void div(){
-      printf("Division of the given numbers is:%d\n",num1/num2);
+      printf("Division of the given numbers is:%f\n",(float)num1/num2);
     }
     void mod(){
       printf("Modulao of the given numbers is:%d\n",num1%num2);
@@ -93,8 +93,9 @@ int main()
       bo:
       other_menu();
       if (choice==1) {
+        result=1;
         for (int i = 0; i < num2; i++) {
-          result=num1*num1;
+          result*=num1;
         }
         printf("Exponent of %d to the power of %d:%d\n",num2,num1,result);
       }
