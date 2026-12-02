@@ -1,2 +1,2 @@
 # Calculator
-# A simple GUI based calculator tool with multiple chices to perform various operations like additional, multiplication, division and modulo with some other operations (like exponential, summation and bitwise operations)hidden in another menu 
+# A simple CLI based calculator tool with multiple chices to perform various operations like additional, multiplication, division and modulo with some other operations (like exponential, summation and bitwise operations)hidden in another menu 
