@@ -53,6 +53,8 @@ int main()
       select();
     }
     heading();
+do{
+    printf("\n");
     re:
     numbers();
     printf("What operation would you like to be performed?\n");
@@ -64,6 +66,7 @@ int main()
     printf("6.Perform all the above operations\n");
     printf("7.Other Operations\n");
     printf("8.Choose other numbers\n");
+    printf("9.Exit\n");
     printf("\n");
     ch:
     select();
@@ -139,8 +142,12 @@ int main()
     else if(choice==8){
       goto re;
     }
+    else if (choice==9){
+      break;
+    }
     else {
       printf("\nEnter a valid choice!!\n");
       goto ch;
     }
+} while(1);{}
 }
